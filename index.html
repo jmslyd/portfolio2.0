@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>James Lloyd | Creative Developer</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@700;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css" />
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="background-animation">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <nav>
+    <div class="logo">LLOYD<span class="dot">.</span></div>
+    
+    <ul id="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="darkToggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+      <div class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-content hidden">
+      <div class="img-wrapper">
+        <img src="profile.jpg" alt="James Lloyd" id="profile-pic" />
+      </div>
+      <h5>Hello, I'm</h5>
+      <h1 id="name">James Lloyd<br><span class="text-gradient">Closas</span></h1>
+      
+      <div class="typing-container">
+        <i class="fas fa-terminal"></i> <span id="typing"></span><span class="cursor">|</span>
+      </div>
+      
+      <p class="hero-sub">
+        I build immersive web experiences and solve problems with code. 
+        Currently focused on <span class="highlight">React</span> and <span class="highlight">Interactive UI</span>.
+      </p>
+      
+      <div class="cta-group">
+        <a href="#projects" class="btn primary">View My Work</a>
+        <a href="#contact" class="btn secondary">Let's Talk</a>
+      </div>
+
+      <div id="socials">
+        <a href="https://github.com/jmslyd" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.facebook.com/closas.jameslloyd.1" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/jms_lyd/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://discord.com/users/jmslyd" target="_blank" aria-label="Discord"><i class="fab fa-discord"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container hidden">
+      <h2 class="section-title">My Arsenal</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="fab fa-html5"></i>
+          <p>HTML5</p>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-css3-alt"></i>
+          <p>CSS3</p>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-js"></i>
+          <p>JavaScript</p>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-react"></i>
+          <p>React</p>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-git-alt"></i>
+          <p>Git</p>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-mobile-alt"></i>
+          <p>Responsive</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title hidden">Selected Works</h2>
+      <div class="project-list">
+        
+        <article class="project-card hidden">
+          <div class="card-image">
+            <img src="https://placehold.co/600x400/111/FFF?text=Smart+Scheduler" alt="Smart Scheduler" />
+            <div class="overlay">
+              <a href="https://jmslyd.github.io/smart_scheduler/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+          <div class="card-content">
+            <h3>Smart Scheduler</h3>
+            <p>An intelligent task management system designed to optimize daily routines. Features automated scheduling and conflict detection.</p>
+            <div class="tags">
+              <span>JavaScript</span>
+              <span>Local Storage</span>
+              <span>Productivity</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card hidden">
+          <div class="card-image">
+            <img src="https://placehold.co/600x400/111/FFF?text=Snapstation" alt="Snapstation" />
+            <div class="overlay">
+              <a href="https://jmslyd.github.io/snapstation/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+          <div class="card-content">
+            <h3>Snapstation</h3>
+            <p>A browser-based photobooth experience. Capture, customize with filters, frames, and download instant photo strips.</p>
+             <div class="tags">
+              <span>Camera API</span>
+              <span>Canvas</span>
+              <span>Multimedia</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card hidden">
+          <div class="card-image">
+            <img src="https://placehold.co/600x400/111/FFF?text=Freedom+Wall" alt="Freedom Wall" />
+            <div class="overlay">
+              <a href="https://jmslyd.github.io/freedomwall/" target="_blank"><i class="fas fa-external-link-alt"></i> View Project</a>
+            </div>
+          </div>
+          <div class="card-content">
+            <h3>Freedom Wall</h3>
+            <p>A digital safe space for users to express anonymous thoughts and feelings. A modern confession booth UI.</p>
+             <div class="tags">
+              <span>Social</span>
+              <span>UI/UX</span>
+              <span>Front-End</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container hidden">
+      <h2 class="section-title">Let's Create Something</h2>
+      <div class="contact-box">
+        <p>I am currently open for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+        
+        <a href="mailto:jameslloydtampipiclosas@gmail.com" class="email-btn">
+          jameslloydtampipiclosas@gmail.com
+        </a>
+        
+        <div class="info-grid">
+            <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <span>0966-935-2097</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Philippines</span>
+            </div>
+        </div>
+      </div>
+      
+      <footer>
+        <p>Designed & Built by James Lloyd Closas &copy; 2026.</p>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>
